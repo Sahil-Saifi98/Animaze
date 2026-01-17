@@ -1,0 +1,139 @@
+body{
+display: flex;
+flex-direction: column;
+color:#EEEEEE;
+}
+a{
+  text-decoration: none;
+}
+.navbar{
+  width: 95%;
+  height: 20px;
+  margin: 50px;
+  text-align: center;
+  position: sticky;
+  top: 10px;
+  border: 2px solid #32005a;
+  display: flex;
+  justify-content: space-between;
+  background-color: #32005a;
+  border-radius: 5px;
+  z-index: 2;
+}
+.navbar *{
+  border: 2px solid #32005a;
+  background-color: rgb(19, 17, 17);
+  color:#EEEEEE;
+  flex-basis: 24%;
+  border-radius: 4px;
+  padding: 13px;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+.navbar a{
+  text-decoration: none;
+  border: 0px;
+}
+.home:hover ,.Anime:hover  ,.Community:hover ,.About_us:hover{
+  cursor: pointer;
+  transform: scale(1.05);
+}
+.head{
+    flex-basis: 5%;
+    display: flex;
+}
+.navbar{
+    flex-basis: 10%;
+    display: flex;
+}
+.continue_watching{
+    flex-basis: 20%;
+    border: 2px red;
+    
+}
+.Top_airing{
+    flex-basis: 25%;
+    display: flex;
+}
+body{
+    background-color: #353434;
+    font-family: Roboto Slab;
+    font-size: 14px;
+  }
+  .top{
+    margin: 50px;
+    width: 80%;
+    height: 400px;
+    display: flex; 
+    border-radius: 10px;
+    align-self: center;
+    /*box-shadow: rgba(52, 99, 139, 0.48) 6px 2px 16px 0px, rgba(33, 34, 119, 0.8) -6px -2px 16px 0px;*/
+  }
+  .content{
+    flex-basis: 55%;
+    display: flex;
+    flex-direction: column;
+  }
+  .title{
+    flex-basis: 20%;
+    background-color: rgb(19, 17, 17);
+    color: #EEEEEE;
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-align: center;
+    border-radius: 8px 0 0 0;
+  }
+  .trends{
+    flex-basis: 80%;
+    padding-left: 0px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(63, 0, 113);
+    color: #f6f5f5;
+    font-weight: 400;
+    font-size: 1.5rem;
+    border-radius: 0 0 0 8px;
+  }
+  .trend{
+    flex-basis: 20%;
+    padding: 10px;
+  }
+  .trend:hover{
+    cursor: pointer;
+    transform: scale(1.015);
+    background-color: #32005a; 
+    
+  }
+  .two{
+    background-color: #610094;
+  }
+
+  .container{
+    flex-basis: 45%;
+    border-radius: 0 8px 8px 0px; 
+    display: flex;
+    align-items: center;
+    justify-items: center;
+  }
+  .swiper{
+    width: 100%;
+    height: 100%;
+  }
+  .swiper-slide img{
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    border-radius: 0 8px 8px 0;
+  }
+  img:hover{
+    cursor: pointer;
+    transform: scale(1.03);
+    
+  }
+  .swiper .swiper-button-prev, .swiper .swiper-button-next{
+    color: #787A91;
+  }
+  .swiper .swiper-pagination-bullet-active{
+    background-color: #fff;
+  }
+  

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animaze | Home</title>
+    <link rel="stylesheet" href="./Community.css">
+</head>
+<body>
+    
+    <div class="navbar">
+        <div class="home"><a href="home.html">Home</a></div>
+        <div class="Anime"><a href="anime.html">Anime</a></div>
+        
+        <div class="Community"><a href="Community.html">Community</a></div>
+        <div class="About_us"><a href="aboutUs.html">About Us</a></div>
+    </div>
+    <ul class="accordian">
+        <li>
+          <input type="radio" name="accordian" id="first">
+          <label for="first">Season 1</label>
+          <div class="episodes">
+            <div class="commentBox">
+                  
+                  <div class="comments">
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two">GOOD</div>
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two">GOOD</div>
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two">GOOD</div>
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two" id="add_after_me">GOOD</div>
+                  </div>
+                  <div class="userComment">
+                    <img src="profile.png" alt="">
+                    <form role="form">
+                      <label for="Comment">Your Comment:
+                      <input  id="comm" type="text">
+                      </label>
+                      <button type="submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+          </div>
+        </li>
+        <li>
+          <input type="radio" name="accordian" id="second">
+          <label for="second">Season 2</label>
+          <div class="episodes">
+            <div class="commentBox">
+                  
+                  <div class="comments">
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two">GOOD</div>
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two">GOOD</div>
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two">GOOD</div>
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two" id="add_after_me">GOOD</div>
+                  </div>
+                  <div class="userComment">
+                    <img src="profile.png" alt="">
+                    <form role="form">
+                      <label for="Comment">Your Comment:
+                      <input  id="comm2" type="text">
+                      </label>
+                      <button type="submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+          </div>
+          </div>
+        </li>
+        <li>
+          <input type="radio" name="accordian" id="third">
+          <label for="third">Season 3</label>
+          <div class="episodes">
+            <div class="commentBox">
+                  
+                  <div class="comments">
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two">GOOD</div>
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two">GOOD</div>
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two">GOOD</div>
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two" id="add_after_me">GOOD</div>
+                  </div>
+                  <div class="userComment">
+                    <img src="profile.png" alt="">
+                    <form role="form">
+                      <label for="Comment">Your Comment:
+                      <input  id="comm" type="text">
+                      </label>
+                      <button type="submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+          </div>
+          </div>
+        </li>
+        <li>
+          <input type="radio" name="accordian" id="fourth">
+          <label for="fourth">Season 4</label>
+          <div class="episodes">
+            <div class="commentBox">
+                  
+                  <div class="comments">
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two">GOOD</div>
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two">GOOD</div>
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two">GOOD</div>
+                    <div class="comment one">GOOD</div>
+                    <div class="comment two" id="add_after_me">GOOD</div>
+                  </div>
+                  <div class="userComment">
+                    <img src="profile.png" alt="">
+                    <form role="form">
+                      <label for="Comment">Your Comment:
+                      <input  id="comm" type="text">
+                      </label>
+                      <button type="submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+          </div>
+          </div>
+        </li>
+        <li>
+          <input type="radio" name="accordian" id="fifth">
+          <label for="fifth">Season 5</label>
+          <div class="episodes">
+            <ul>
+              <li>Episode 1</li>
+              <li>Episode 2</li>
+              <li>Episode 3</li>
+              <li>Episode 4</li>
+              <li>Episode 5</li>
+              <li>Episode 6</li>
+              <li>Episode 7</li>
+              <li>Episode 8</li>
+              <li>Episode 9</li>
+              <li>Episode 10</li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+      <div class="userTopic">
+                    <img src="profile.png" alt="">
+                    <form id="form">
+                      <label for="Topic">Add topic:
+                      <input  id="topic" type="text">
+                      </label>
+                      <button type="submit">Add</button>
+                    </form>
+      </div>
+      <script>
+const inputBox = document.querySelector('#comm');
+const form = document.querySelector('[role="form"]');
+const commentList = document.querySelector('.comments');
+
+const createComment = (comment) =>{
+    const newComment = document.createElement('div');
+    newComment.innerHTML = `
+    <div class="comment one">${comment}</div>
+    `
+    commentList.append(newComment);
+}
+
+const addComment = (e) => {
+    e.preventDefault();
+    if (inputBox.value.trim() !== "") {
+        createComment(inputBox.value)
+        inputBox.value = ""
+    }
+}
+
+form.addEventListener('submit',addComment);
+
+
+const inputBox1 = document.querySelector('#topic');
+const form1 = document.querySelector('#form');
+const topicList = document.querySelector('.accordian');
+
+const createTopic = (Topic) =>{
+    const newTopic = document.createElement('li');
+    newTopic.innerHTML=`<input type="radio" name="accordian" id="second">
+    <label for="second">${Topic}</label>
+    <div class="episodes">
+      <ul>
+        <li>Episode 1</li>
+        <li>Episode 2</li>
+        <li>Episode 3</li>
+        <li>Episode 4</li>
+        <li>Episode 5</li>
+        <li>Episode 6</li>
+        <li>Episode 7</li>
+        <li>Episode 8</li>
+        <li>Episode 9</li>
+        <li>Episode 10</li>
+      </ul>
+    </div>`
+    
+    topicList.append(newTopic);
+}
+
+const addTopic = (e) => {
+    e.preventDefault();
+    if (inputBox1.value.trim() !== "") {
+        createTopic(inputBox1.value)
+        inputBox1.value = ""
+    }
+}
+
+form1.addEventListener('submit',addTopic);
+      </script>
+      <script src="Community.js"></script>
+</body>
+</html>

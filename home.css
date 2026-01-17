@@ -1,0 +1,62 @@
+
+body{
+  display: flex;
+  flex-direction: column;
+  background-color: #171717;
+  font-family: Roboto Slab;
+  font-size: 14px;
+}
+
+.head{
+  flex-basis: 5%;
+  
+  display: flex;
+}
+.navbar{
+  flex-basis: 10%;
+ 
+  display: flex;
+}
+.navbar{
+  width: 95%;
+  height: 20px;
+  margin: 20px;
+  text-align: center;
+  position: sticky;
+  top: 10px;
+  
+  display: flex;
+  justify-content: space-between;
+  background-color: #32005a;
+  border-radius: 5px;
+  z-index: 2;
+}
+.navbar *{
+  border: 2px solid #32005a;
+  background-color: rgb(19, 17, 17);
+  color:#EEEEEE;
+  flex-basis: 24%;
+  border-radius: 4px;
+  padding: 13px;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+.navbar a{
+  text-decoration: none;
+  border: 0px;
+}
+  
+  .home:hover ,.Anime:hover ,.Community:hover ,.About_us:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+  }
+  .screen{
+    flex-basis: 75%;
+    width: 100%;
+    height: 100%;
+    float: center;
+  }
+  swiper-container{
+    height: 100%;
+    width: 100%;
+  }
