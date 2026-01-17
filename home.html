@@ -2,30 +2,275 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Animaze | Home</title>
     <link rel="stylesheet" href="./home.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    
-    <div class="navbar">
-        <div class="home"><a href="home.html">Home</a></div>
-        <div class="Anime"><a href="anime.html">Anime</a></div>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">ANIMAZE</span>
+                <span class="logo-pulse"></span>
+            </div>
+            <div class="nav-links">
+                <a href="home.html" class="nav-link active">Home</a>
+                <a href="anime.html" class="nav-link">Anime</a>
+                <a href="Community.html" class="nav-link">Community</a>
+                <a href="aboutUs.html" class="nav-link">About Us</a>
+            </div>
+            <div class="search-container">
+                <input type="text" placeholder="Search anime..." class="search-input">
+                <span class="search-icon">🔍</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video Slider -->
+    <section class="hero-section">
+        <div class="hero-slider">
+            <div class="slide active">
+                <video autoplay muted loop playsinline>
+                    <source src="goku-ultra-instinct-universe-dragon-ball-super-moewalls.com.mp4" type="video/mp4">
+                </video>
+                <div class="slide-overlay">
+                    <h2 class="slide-title">Dragon Ball Super</h2>
+                    <p class="slide-description">Ultra Instinct Unleashed</p>
+                    <button class="watch-btn">Watch Now</button>
+                </div>
+            </div>
+            <div class="slide">
+                <video autoplay muted loop playsinline>
+                    <source src="nobara-kugisaki-nails-hammer-jujutsu-kaisen-moewalls.com.mp4" type="video/mp4">
+                </video>
+                <div class="slide-overlay">
+                    <h2 class="slide-title">Jujutsu Kaisen</h2>
+                    <p class="slide-description">Nobara's Power</p>
+                    <button class="watch-btn">Watch Now</button>
+                </div>
+            </div>
+            <div class="slide">
+                <video autoplay muted loop playsinline>
+                    <source src="Sasuke-Uchiha.mp4" type="video/mp4">
+                </video>
+                <div class="slide-overlay">
+                    <h2 class="slide-title">Naruto Shippuden</h2>
+                    <p class="slide-description">Sasuke Uchiha</p>
+                    <button class="watch-btn">Watch Now</button>
+                </div>
+            </div>
+            <div class="slide">
+                <video autoplay muted loop playsinline>
+                    <source src="zenitsu-first-form-thunderclap-flash-demon-slayer-moewalls.com.mp4" type="video/mp4">
+                </video>
+                <div class="slide-overlay">
+                    <h2 class="slide-title">Demon Slayer</h2>
+                    <p class="slide-description">Thunder Breathing</p>
+                    <button class="watch-btn">Watch Now</button>
+                </div>
+            </div>
+            <div class="slide">
+                <video autoplay muted loop playsinline>
+                    <source src="zoro-nitoryu-iai-rashomon-one-piece-moewalls.com.mp4" type="video/mp4">
+                </video>
+                <div class="slide-overlay">
+                    <h2 class="slide-title">One Piece</h2>
+                    <p class="slide-description">Zoro's Technique</p>
+                    <button class="watch-btn">Watch Now</button>
+                </div>
+            </div>
+            <div class="slide">
+                <video autoplay muted loop playsinline>
+                    <source src="zenitsu-agatsuma-kimetsu-no-yaiba-moewalls.com.mp4" type="video/mp4">
+                </video>
+                <div class="slide-overlay">
+                    <h2 class="slide-title">Demon Slayer</h2>
+                    <p class="slide-description">Zenitsu Agatsuma</p>
+                    <button class="watch-btn">Watch Now</button>
+                </div>
+            </div>
+        </div>
         
-        <div class="Community"><a href="Community.html">Community</a></div>
-        <div class="About_us"><a href="aboutUs.html">About Us</a></div>
-    </div>
-    <div class="screen">
-    <swiper-container autoplay slides-per-view="1" speed="1500" loop="true" navigation="true" pagination="true" scrollbar="true">
-        <swiper-slide ><video src="goku-ultra-instinct-universe-dragon-ball-super-moewalls.com.mp4" width="100%" height="100%"  autoplay muted ></video></swiper-slide>
-        <swiper-slide ><video src="nobara-kugisaki-nails-hammer-jujutsu-kaisen-moewalls.com.mp4" width="100%" height="100%"  autoplay muted></video></swiper-slide>
-        <swiper-slide ><video src="Sasuke-Uchiha.mp4" width="100%" height="100%" autoplay muted></video></swiper-slide>
-        <swiper-slide ><video src="zenitsu-first-form-thunderclap-flash-demon-slayer-moewalls.com.mp4" width="100%" height="100%" autoplay muted></video></swiper-slide>
-        <swiper-slide ><video src="zoro-nitoryu-iai-rashomon-one-piece-moewalls.com.mp4" width="100%" height="100%"  autoplay muted></video></swiper-slide>
-        <swiper-slide ><video src="zenitsu-agatsuma-kimetsu-no-yaiba-moewalls.com.mp4" width="100%" height="100%"  autoplay muted></video></swiper-slide>
-    </swiper-container>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-element-bundle.min.js"></script>
-    </div>
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+            <button class="slider-btn prev">❮</button>
+            <button class="slider-btn next">❯</button>
+        </div>
+        
+        <!-- Slider Indicators -->
+        <div class="slider-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+            <span class="indicator" data-slide="3"></span>
+            <span class="indicator" data-slide="4"></span>
+            <span class="indicator" data-slide="5"></span>
+        </div>
+    </section>
+
+    <!-- Quick Stats Section -->
+    <section class="stats-section">
+        <div class="stat-card">
+            <div class="stat-icon">📺</div>
+            <div class="stat-number">1000+</div>
+            <div class="stat-label">Anime Series</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon">🎬</div>
+            <div class="stat-number">50K+</div>
+            <div class="stat-label">Episodes</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon">👥</div>
+            <div class="stat-number">100K+</div>
+            <div class="stat-label">Active Users</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon">⭐</div>
+            <div class="stat-number">4.9</div>
+            <div class="stat-label">Average Rating</div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories-section">
+        <h2 class="section-title">Browse by Genre</h2>
+        <div class="categories-grid">
+            <div class="category-card">
+                <div class="category-icon">⚔️</div>
+                <h3>Action</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">❤️</div>
+                <h3>Romance</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">😂</div>
+                <h3>Comedy</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">🔮</div>
+                <h3>Fantasy</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">🎭</div>
+                <h3>Drama</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">🚀</div>
+                <h3>Sci-Fi</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>ANIMAZE</h3>
+                <p>Your ultimate destination for anime streaming</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="anime.html">Browse Anime</a>
+                <a href="Community.html">Community</a>
+                <a href="aboutUs.html">About Us</a>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" class="social-icon">📘</a>
+                    <a href="#" class="social-icon">🐦</a>
+                    <a href="#" class="social-icon">📷</a>
+                    <a href="#" class="social-icon">▶️</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Animaze. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Slider Functionality
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const indicators = document.querySelectorAll('.indicator');
+        const totalSlides = slides.length;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            indicators.forEach(ind => ind.classList.remove('active'));
+            
+            currentSlide = (index + totalSlides) % totalSlides;
+            slides[currentSlide].classList.add('active');
+            indicators[currentSlide].classList.add('active');
+            
+            // Play current video
+            const currentVideo = slides[currentSlide].querySelector('video');
+            if (currentVideo) {
+                currentVideo.play();
+            }
+        }
+
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+        }
+
+        function prevSlide() {
+            showSlide(currentSlide - 1);
+        }
+
+        // Auto-slide every 5 seconds
+        let autoSlide = setInterval(nextSlide, 5000);
+
+        // Button controls
+        document.querySelector('.next').addEventListener('click', () => {
+            clearInterval(autoSlide);
+            nextSlide();
+            autoSlide = setInterval(nextSlide, 5000);
+        });
+
+        document.querySelector('.prev').addEventListener('click', () => {
+            clearInterval(autoSlide);
+            prevSlide();
+            autoSlide = setInterval(nextSlide, 5000);
+        });
+
+        // Indicator controls
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => {
+                clearInterval(autoSlide);
+                showSlide(index);
+                autoSlide = setInterval(nextSlide, 5000);
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.querySelector('.search-input');
+        searchInput.addEventListener('focus', function() {
+            this.parentElement.classList.add('active');
+        });
+        searchInput.addEventListener('blur', function() {
+            if (!this.value) {
+                this.parentElement.classList.remove('active');
+            }
+        });
+
+        // Category cards animation on hover
+        const categoryCards = document.querySelectorAll('.category-card');
+        categoryCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px) scale(1.05)';
+            });
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+    </script>
 </body>
 </html>

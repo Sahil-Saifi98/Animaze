@@ -1,228 +1,262 @@
-<html>
-    <head>
-        <title>Anime</title>
-        <link rel="stylesheet" href="./viewer.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    </head>
-    <body>
-      
-        <div class="navbar">
-          <div class="home"><a href="home.html">Home</a></div>
-          <div class="Anime"><a href="anime.html">Anime</a> </div>
-          
-          <div class="Community"><a href="Community.html">Community</a></div>
-          <div class="About_us"><a href="aboutUs.html">About Us</a></div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animaze | Watch Anime</title>
+    <link rel="stylesheet" href="./viewer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">ANIMAZE</span>
+                <span class="logo-pulse"></span>
+            </div>
+            <div class="nav-links">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="anime.html" class="nav-link">Anime</a>
+                <a href="Community.html" class="nav-link">Community</a>
+                <a href="aboutUs.html" class="nav-link">About Us</a>
+            </div>
         </div>
-        <div class="top">
-            <div class="anime_viewer">
-                <div class="view">
-                  <video width="100%" height="100%"  controls autoplay>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Video Player Section -->
+        <div class="player-section">
+            <div class="video-container">
+                <video id="mainPlayer" controls controlsList="nodownload">
                     <source src="friends_s01e01_720p_bluray_x264-sujaidr.mkv" type="video/mp4">
-                  </video>
+                    Your browser does not support the video tag.
+                </video>
+                <div class="video-controls-overlay">
+                    <div class="video-title-overlay">
+                        <h2 id="currentEpisodeTitle">Episode 1 - Demon Slayer</h2>
+                        <p id="currentSeason">Season 1</p>
+                    </div>
                 </div>
-                <div class="title">
-                    <p>Episode 01- Demon Slayer </p> 
-                </div>
             </div>
-            <div class="navigator">
-                <ul class="accordian">
-                    <li>
-                      <input type="radio" name="accordian" id="first">
-                      <label for="first">&nbsp Season 1</label>
-                      <div class="episodes">
-                        <ul>
-                          <li onclick="change">Episode 1</li>
-                          <li>Episode 2</li>
-                          <li>Episode 3</li>
-                          <li>Episode 4</li>
-                          <li>Episode 5</li>
-                          <li>Episode 6</li>
-                          <li>Episode 7</li>
-                          <li>Episode 8</li>
-                          <li>Episode 9</li>
-                          <li>Episode 10</li>
-                          <li>Episode 1</li>
-                          <li>Episode 2</li>
-                          <li>Episode 3</li>
-                          <li>Episode 4</li>
-                          <li>Episode 5</li>
-                          <li>Episode 6</li>
-                          <li>Episode 7</li>
-                          <li>Episode 8</li>
-                          <li>Episode 9</li>
-                          <li>Episode 10</li>
-                        </ul>
-                      </div>
-                    </li>
-                    <li>
-                      <input type="radio" name="accordian" id="second">
-                      <label for="second">&nbsp Season 2</label>
-                      <div class="episodes">
-                        <ul>
-                          <li>Episode 1</li>
-                          <li>Episode 2</li>
-                          <li>Episode 3</li>
-                          <li>Episode 4</li>
-                          <li>Episode 5</li>
-                          <li>Episode 6</li>
-                          <li>Episode 7</li>
-                          <li>Episode 8</li>
-                          <li>Episode 9</li>
-                          <li>Episode 10</li>
-                        </ul>
-                      </div>
-                    </li>
-                    <li>
-                      <input type="radio" name="accordian" id="third">
-                      <label for="third">&nbsp Season 3</label>
-                      <div class="episodes">
-                        <ul>
-                          <li>Episode 1</li>
-                          <li>Episode 2</li>
-                          <li>Episode 3</li>
-                          <li>Episode 4</li>
-                          <li>Episode 5</li>
-                          <li>Episode 6</li>
-                          <li>Episode 7</li>
-                          <li>Episode 8</li>
-                          <li>Episode 9</li>
-                          <li>Episode 10</li>
-                        </ul>
-                      </div>
-                    </li>
-                    <li>
-                      <input type="radio" name="accordian" id="fourth">
-                      <label for="fourth">&nbsp Season 4</label>
-                      <div class="episodes">
-                        <ul>
-                          <li>Episode 1</li>
-                          <li>Episode 2</li>
-                          <li>Episode 3</li>
-                          <li>Episode 4</li>
-                          <li>Episode 5</li>
-                          <li>Episode 6</li>
-                          <li>Episode 7</li>
-                          <li>Episode 8</li>
-                          <li>Episode 9</li>
-                          <li>Episode 10</li>
-                        </ul>
-                      </div>
-                    </li>
-                    <li>
-                      <input type="radio" name="accordian" id="fifth">
-                      <label for="fifth">&nbsp Season 5</label>
-                      <div class="episodes">
-                        <ul>
-                          <li>Episode 1</li>
-                          <li>Episode 2</li>
-                          <li>Episode 3</li>
-                          <li>Episode 4</li>
-                          <li>Episode 5</li>
-                          <li>Episode 6</li>
-                          <li>Episode 7</li>
-                          <li>Episode 8</li>
-                          <li>Episode 9</li>
-                          <li>Episode 10</li>
-                        </ul>
-                      </div>
-                    </li>
-                  </ul>
-            </div>
-        </div>
-        <div class="bottom">
-          <div class="description">
-            <div class="icon"><img src="demaon slayer.jpg" alt=""></div>
-            <div class="content">
-              <div class="about">
-                <h2>Anime Name</h2>
-                <p>Some basic description about Anime about 30-50 words.</p>
-              </div>
-              <div class="rating">
-                <div class="rated">
-                  <span>Anime Rating : </span>
-                  <span class="fa fa-star checked"></span>
-          <span class="fa fa-star checked"></span>
-          <span class="fa fa-star checked"></span>
-          <span class="fa fa-star"></span>
-          <span class="fa fa-star"></span>
-                </div>
-                <div class="rate">
-                  <span>Rate it : </span>
-                  <span>
-                    <div class="rate-it">
-            <div class="star-widget">
-              <input type="radio" name="rate" id="rate-5">
-              <label for="rate-5" class="fa fa-star"></label>
-              <input type="radio" name="rate" id="rate-4">
-              <label for="rate-4" class="fa fa-star"></label>
-              <input type="radio" name="rate" id="rate-3">
-              <label for="rate-3" class="fa fa-star"></label>
-              <input type="radio" name="rate" id="rate-2">
-              <label for="rate-2" class="fa fa-star"></label>
-              <input type="radio" name="rate" id="rate-1">
-              <label for="rate-1" class="fa fa-star"></label>
-            </div>
-          </div>
-                  </span>
-                </div>
-              </div>
-              <div class="like">
-                <!-- LikeBtn.com BEGIN -->
-          <span class="likebtn-wrapper" data-theme="custom" data-icon_l_c_v="#0516fb" data-icon_d_c_v="#0508fb" data-ef_voting="grow" data-identifier="item_1" data-show_dislike_label="true"></span>
-          
-          <!-- LikeBtn.com END -->
-              </div>
-            </div>
-          </div>
-          <div class="commentBox">
-            <div class="label"><p>Comments</p></div>
-            <div class="comments">
-              <div class="comment one">GOOD</div>
-              <div class="comment two">GOOD</div>
-              <div class="comment one">GOOD</div>
-              <div class="comment two">GOOD</div>
-              <div class="comment one">GOOD</div>
-              <div class="comment two">GOOD</div>
-              <div class="comment one">GOOD</div>
-              <div class="comment two" id="add_after_me">GOOD</div>
-            </div>
-            <div class="userComment">
-              <img src="profile.png" alt="">
-              <form role="form">
-                <label for="Comment">Your Comment:
-                <input  id="comm" type="text">
-                </label>
-                <button type="submit">Submit</button>
-              </form>
-          </div>
-      </div>
-                <script>
-                  const inputBox = document.querySelector('#comm');
-const form = document.querySelector('[role="form"]');
-const commentList = document.querySelector('.comments');
 
-const createComment = (comment) =>{
-    const newComment = document.createElement('div');
-    newComment.innerHTML = `
-    <div class="comment one">${comment}</div>
-    `
-    commentList.append(newComment);
-}
-
-const addComment = (e) => {
-    e.preventDefault();
-    if (inputBox.value.trim() !== "") {
-        createComment(inputBox.value)
-        inputBox.value = ""
-    }
-}
-
-form.addEventListener('submit',addComment);
-                </script>
+            <!-- Episode Navigation -->
+            <div class="episode-nav">
+                <button class="ep-nav-btn" id="prevEpisode">
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <span class="ep-counter">Episode <span id="currentEp">1</span> of <span id="totalEp">10</span></span>
+                <button class="ep-nav-btn" id="nextEpisode">
+                    Next <i class="fas fa-chevron-right"></i>
+                </button>
             </div>
         </div>
 
-        <script>(function(d,e,s){if(d.getElementById("likebtn_wjs"))return;a=d.createElement(e);m=d.getElementsByTagName(e)[0];a.async=1;a.id="likebtn_wjs";a.src=s;m.parentNode.insertBefore(a, m)})(document,"script","//w.likebtn.com/js/w/widget.js");</script>
-        <script src="viewer.js"></script>
-    </body>
+        <!-- Sidebar Episodes List -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h3><i class="fas fa-list"></i> Episodes</h3>
+                <button class="toggle-sidebar" id="toggleSidebar">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="season-list">
+                <div class="season-item">
+                    <input type="radio" name="season" id="season1" checked>
+                    <label for="season1" class="season-label">
+                        <i class="fas fa-plus-circle"></i>
+                        <span>Season 1</span>
+                    </label>
+                    <div class="episodes-container">
+                        <div class="episode-item active" data-episode="1" data-season="1">
+                            <div class="ep-number">01</div>
+                            <div class="ep-info">
+                                <h4>Cruelty</h4>
+                                <p>24 min</p>
+                            </div>
+                            <i class="fas fa-play-circle ep-play-icon"></i>
+                        </div>
+                        <div class="episode-item" data-episode="2" data-season="1">
+                            <div class="ep-number">02</div>
+                            <div class="ep-info">
+                                <h4>Trainer Sakonji Urokodaki</h4>
+                                <p>24 min</p>
+                            </div>
+                            <i class="fas fa-play-circle ep-play-icon"></i>
+                        </div>
+                        <div class="episode-item" data-episode="3" data-season="1">
+                            <div class="ep-number">03</div>
+                            <div class="ep-info">
+                                <h4>Sabito and Makomo</h4>
+                                <p>24 min</p>
+                            </div>
+                            <i class="fas fa-play-circle ep-play-icon"></i>
+                        </div>
+                        <div class="episode-item" data-episode="4" data-season="1">
+                            <div class="ep-number">04</div>
+                            <div class="ep-info">
+                                <h4>Final Selection</h4>
+                                <p>24 min</p>
+                            </div>
+                            <i class="fas fa-play-circle ep-play-icon"></i>
+                        </div>
+                        <div class="episode-item" data-episode="5" data-season="1">
+                            <div class="ep-number">05</div>
+                            <div class="ep-info">
+                                <h4>My Own Steel</h4>
+                                <p>24 min</p>
+                            </div>
+                            <i class="fas fa-play-circle ep-play-icon"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="season-item">
+                    <input type="radio" name="season" id="season2">
+                    <label for="season2" class="season-label">
+                        <i class="fas fa-plus-circle"></i>
+                        <span>Season 2</span>
+                    </label>
+                    <div class="episodes-container">
+                        <div class="episode-item" data-episode="1" data-season="2">
+                            <div class="ep-number">01</div>
+                            <div class="ep-info">
+                                <h4>Episode 1</h4>
+                                <p>24 min</p>
+                            </div>
+                            <i class="fas fa-play-circle ep-play-icon"></i>
+                        </div>
+                        <div class="episode-item" data-episode="2" data-season="2">
+                            <div class="ep-number">02</div>
+                            <div class="ep-info">
+                                <h4>Episode 2</h4>
+                                <p>24 min</p>
+                            </div>
+                            <i class="fas fa-play-circle ep-play-icon"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="season-item">
+                    <input type="radio" name="season" id="season3">
+                    <label for="season3" class="season-label">
+                        <i class="fas fa-plus-circle"></i>
+                        <span>Season 3</span>
+                    </label>
+                    <div class="episodes-container">
+                        <div class="episode-item" data-episode="1" data-season="3">
+                            <div class="ep-number">01</div>
+                            <div class="ep-info">
+                                <h4>Episode 1</h4>
+                                <p>24 min</p>
+                            </div>
+                            <i class="fas fa-play-circle ep-play-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Anime Info Section -->
+    <div class="info-section">
+        <div class="anime-details">
+            <div class="anime-poster">
+                <img src="demaon slayer.jpg" alt="Demon Slayer">
+            </div>
+            <div class="anime-info-content">
+                <h1>Demon Slayer: Kimetsu no Yaiba</h1>
+                <p class="anime-description">
+                    Tanjiro Kamado, joined with Inosuke Hashibira and Zenitsu Agatsuma, boards the Infinity Train on a new mission to investigate the mysterious disappearance of over forty people in a very short time.
+                </p>
+                <div class="anime-stats">
+                    <div class="stat">
+                        <i class="fas fa-star"></i>
+                        <span class="stat-value">9.4</span>
+                        <span class="stat-label">Rating</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-film"></i>
+                        <span class="stat-value">26</span>
+                        <span class="stat-label">Episodes</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-calendar"></i>
+                        <span class="stat-value">2019</span>
+                        <span class="stat-label">Year</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-tag"></i>
+                        <span class="stat-value">Action</span>
+                        <span class="stat-label">Genre</span>
+                    </div>
+                </div>
+                
+                <!-- Rating Section -->
+                <div class="rating-section">
+                    <h3>Rate This Anime</h3>
+                    <div class="star-rating">
+                        <input type="radio" name="rating" id="star5" value="5">
+                        <label for="star5"><i class="fas fa-star"></i></label>
+                        <input type="radio" name="rating" id="star4" value="4">
+                        <label for="star4"><i class="fas fa-star"></i></label>
+                        <input type="radio" name="rating" id="star3" value="3">
+                        <label for="star3"><i class="fas fa-star"></i></label>
+                        <input type="radio" name="rating" id="star2" value="2">
+                        <label for="star2"><i class="fas fa-star"></i></label>
+                        <input type="radio" name="rating" id="star1" value="1">
+                        <label for="star1"><i class="fas fa-star"></i></label>
+                    </div>
+                    <p class="rating-message"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Comments Section -->
+        <div class="comments-section">
+            <h2><i class="fas fa-comments"></i> Comments</h2>
+            
+            <div class="comment-input">
+                <div class="user-avatar">👤</div>
+                <input type="text" id="commentText" placeholder="Add a comment..." class="comment-field">
+                <button id="submitComment" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Post
+                </button>
+            </div>
+
+            <div class="comments-list" id="commentsList">
+                <div class="comment">
+                    <div class="user-avatar">🧑</div>
+                    <div class="comment-content">
+                        <h4>Anime Fan <span class="comment-time">2 hours ago</span></h4>
+                        <p>This episode was amazing! The animation quality is insane!</p>
+                        <div class="comment-actions">
+                            <button class="like-btn"><i class="fas fa-thumbs-up"></i> 12</button>
+                            <button class="reply-btn"><i class="fas fa-reply"></i> Reply</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="comment">
+                    <div class="user-avatar">👩</div>
+                    <div class="comment-content">
+                        <h4>OtakuMaster <span class="comment-time">5 hours ago</span></h4>
+                        <p>Can't wait for the next episode! Tanjiro is such a great protagonist.</p>
+                        <div class="comment-actions">
+                            <button class="like-btn"><i class="fas fa-thumbs-up"></i> 8</button>
+                            <button class="reply-btn"><i class="fas fa-reply"></i> Reply</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./viewer.js"></script>
+</body>
 </html>

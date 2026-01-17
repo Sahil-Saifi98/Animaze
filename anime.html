@@ -1,126 +1,430 @@
-<html>
-    <head>
-        <title>Weeb store</title>
-        <link rel="stylesheet" href="./anime.css">
-        <link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
-/>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
-    </head>
-    <body>
-        
-        <div class="navbar">
-          <div class="home"><a href="home.html">Home</a></div>
-          <div class="Anime"><a href="anime.html">Anime</a> </div>
-          
-          <div class="Community"><a href="Community.html">Community</a></div>
-          <div class="About_us"><a href="aboutUs.html">About Us</a></div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animaze | Browse Anime</title>
+    <link rel="stylesheet" href="./anime.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">ANIMAZE</span>
+                <span class="logo-pulse"></span>
+            </div>
+            <div class="nav-links">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="anime.html" class="nav-link active">Anime</a>
+                <a href="Community.html" class="nav-link">Community</a>
+                <a href="aboutUs.html" class="nav-link">About Us</a>
+            </div>
+            <div class="search-container">
+                <input type="text" placeholder="Search anime..." class="search-input" id="animeSearch">
+                <span class="search-icon">🔍</span>
+            </div>
         </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1 class="page-title">Discover Anime</h1>
+        <p class="page-subtitle">Explore the best anime series and movies</p>
+    </div>
+
+    <!-- Filter Section -->
+    <div class="filter-section">
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="airing">Top Airing</button>
+            <button class="filter-btn" data-filter="trending">Trending</button>
+            <button class="filter-btn" data-filter="classics">Classics</button>
+        </div>
+    </div>
+
+    <!-- Top Airing Section -->
+    <section class="anime-section" data-category="airing">
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="title-icon">🔥</span>
+                Top Airing
+            </h2>
+            <a href="#" class="view-all">View All →</a>
         </div>
         
-        <div class="top">
-            <div class="content">
-              <div class="title">
-                <p>Top Airing </p>
-              </div>
-              <div class="trends">
-                <div class="trend"> <a href="Viewer.html">Attack on Titan: The Final Season Part 3</a></div>
-                <div class="trend two">Vinland Saga: 2nd Season</div>
-                <div class="trend">One Piece</div>
-                <div class="trend two">Bungo Stray Dogs 4</div>
-                <div class="trend">My Hero Academia Season 6</div>
-              </div>
+        <div class="anime-container">
+            <div class="anime-list">
+                <a href="Viewer.html" class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="attack on titan 3.jpg" alt="Attack on Titan">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <span class="episode-badge">New Episode</span>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Attack on Titan: Final Season Part 3</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 9.5</span>
+                                <span class="episodes">EP 1-12</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="vinland-saga-season-2.webp" alt="Vinland Saga">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <span class="episode-badge">New Episode</span>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Vinland Saga: 2nd Season</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 9.2</span>
+                                <span class="episodes">EP 1-24</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="one piece.jpg" alt="One Piece">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <span class="episode-badge hot">Hot</span>
+                        </div>
+                        <div class="anime-info">
+                            <h3>One Piece</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 9.0</span>
+                                <span class="episodes">EP 1-1000+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="Bungo stray dogs.jpg" alt="Bungo Stray Dogs">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Bungo Stray Dogs 4</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 8.8</span>
+                                <span class="episodes">EP 1-13</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="my hero academia.webp" alt="My Hero Academia">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="anime-info">
+                            <h3>My Hero Academia Season 6</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 8.9</span>
+                                <span class="episodes">EP 1-25</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="container">
-              <div class="swiper">
-            <!-- Additional required wrapper -->
-            <div class="swiper-wrapper">
-              <!-- Slides -->
-              <div class="swiper-slide"><img src="attack on titan 3.jpg" ></img></div>
-              <div class="swiper-slide"><img src="vinland-saga-season-2.webp" ></img></div>
-              <div class="swiper-slide"><img src="one piece.jpg" ></img></div>
-              <div class="swiper-slide"><img src="Bungo stray dogs.jpg"></img></div>
-              <div class="swiper-slide"><img src="my hero academia.webp" ></img></div>
-            </div>
-            <!-- If we need pagination -->
-            <div class="swiper-pagination"></div>
-          
-            <!-- If we need navigation buttons -->
-            <div class="swiper-button-prev"></div>
-            <div class="swiper-button-next"></div>
-          </div>
-            </div>
-          </div>
-          <div class="top">
-            <div class="content">
-              <div class="title">
-                <p>Trending Now</p>
-              </div>
-              <div class="trends">
-                <div class="trend">Death Note</div>
-                <div class="trend two">Fullmetal Alchemist: Brotherhood</div>
-                <div class="trend"> One Punch Man</div>
-                <div class="trend two">Sword Art Online</div>
-                <div class="trend">Demon Slayer: Kimetsu no Yaiba</div>
-              </div>
-            </div>
-            <div class="container">
-              <div class="swiper">
-            <!-- Additional required wrapper -->
-            <div class="swiper-wrapper">
-              <!-- Slides -->
-              <div class="swiper-slide"><img src="death note.jpg" ></img></div>
-              <div class="swiper-slide"><img src="fullmetal.jpg" ></img></div>
-              <div class="swiper-slide"><img src="one punch man.webp" ></img></div>
-              <div class="swiper-slide"><img src="sword art online.jpg" ></img></div>
-              <div class="swiper-slide"><img src="demaon slayer.jpg" ></img></div>
-            </div>
-            <!-- If we need pagination -->
-            <div class="swiper-pagination"></div>
-          
-            <!-- If we need navigation buttons -->
-            <div class="swiper-button-prev"></div>
-            <div class="swiper-button-next"></div>
-          </div>
-            </div>
-          </div>
-          <div class="top">
-            <div class="content">
-              <div class="title">
-                <p>All Time Hits</p>
-              </div>
-              <div class="trends">
-                <div class="trend">Cowboy Bebop</div>
-                <div class="trend two"> Naruto</div>
-                <div class="trend">Revolutionary Girl Utena</div>
-                <div class="trend two">Tatami Galaxy</div>
-                <div class="trend">Aku No Hana</div>
-              </div>
-            </div>
-            <div class="container">
-              <div class="swiper">
-            <!-- Additional required wrapper -->
-            <div class="swiper-wrapper">
-              <!-- Slides -->
-              <div class="swiper-slide"><img src="cowboy bebop.jpg" ></img></div>
-              <div class="swiper-slide"><img src="naruto.png" ></img></div>
-              <div class="swiper-slide"><img src="revolutionary.jpg" ></img></div>
-              <div class="swiper-slide"><img src="tatamy galaxy.jpg" ></img></div>
-              <div class="swiper-slide"><img src="aku no hana.jpg" ></img></div>
-            </div>
-            <!-- If we need pagination -->
-            <div class="swiper-pagination"></div>
-          
-            <!-- If we need navigation buttons -->
-            <div class="swiper-button-prev"></div>
-            <div class="swiper-button-next"></div>
-          </div>
-            </div>
-          </div>
+        </div>
+    </section>
+
+    <!-- Trending Section -->
+    <section class="anime-section" data-category="trending">
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="title-icon">📈</span>
+                Trending Now
+            </h2>
+            <a href="#" class="view-all">View All →</a>
+        </div>
         
-        <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
-        <script src="anime.js"></script>
-    </body>
+        <div class="anime-container">
+            <div class="anime-list">
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="death note.jpg" alt="Death Note">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <span class="episode-badge trending">Trending</span>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Death Note</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 9.3</span>
+                                <span class="episodes">EP 1-37</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="fullmetal.jpg" alt="Fullmetal Alchemist">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <span class="episode-badge trending">Trending</span>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Fullmetal Alchemist: Brotherhood</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 9.7</span>
+                                <span class="episodes">EP 1-64</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="one punch man.webp" alt="One Punch Man">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="anime-info">
+                            <h3>One Punch Man</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 8.9</span>
+                                <span class="episodes">EP 1-24</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="sword art online.jpg" alt="Sword Art Online">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Sword Art Online</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 8.5</span>
+                                <span class="episodes">EP 1-25</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="demaon slayer.jpg" alt="Demon Slayer">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <span class="episode-badge hot">Hot</span>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Demon Slayer: Kimetsu no Yaiba</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 9.4</span>
+                                <span class="episodes">EP 1-26</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Time Classics Section -->
+    <section class="anime-section" data-category="classics">
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="title-icon">🏆</span>
+                All Time Classics
+            </h2>
+            <a href="#" class="view-all">View All →</a>
+        </div>
+        
+        <div class="anime-container">
+            <div class="anime-list">
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="cowboy bebop.jpg" alt="Cowboy Bebop">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <span class="episode-badge classic">Classic</span>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Cowboy Bebop</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 9.2</span>
+                                <span class="episodes">EP 1-26</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="naruto.png" alt="Naruto">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <span class="episode-badge classic">Classic</span>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Naruto</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 8.8</span>
+                                <span class="episodes">EP 1-220</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="revolutionary.jpg" alt="Revolutionary Girl Utena">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Revolutionary Girl Utena</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 8.6</span>
+                                <span class="episodes">EP 1-39</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="tatamy galaxy.jpg" alt="Tatami Galaxy">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="anime-info">
+                            <h3>The Tatami Galaxy</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 8.7</span>
+                                <span class="episodes">EP 1-11</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="anime-item">
+                    <div class="anime-card">
+                        <div class="anime-image">
+                            <img src="aku no hana.jpg" alt="Aku no Hana">
+                            <div class="play-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="anime-info">
+                            <h3>Aku No Hana</h3>
+                            <div class="anime-meta">
+                                <span class="rating">⭐ 7.9</span>
+                                <span class="episodes">EP 1-13</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script>
+        // Filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const sections = document.querySelectorAll('.anime-section');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.dataset.filter;
+                
+                // Update active button
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                // Show/hide sections
+                sections.forEach(section => {
+                    if (filter === 'all') {
+                        section.style.display = 'block';
+                    } else {
+                        if (section.dataset.category === filter) {
+                            section.style.display = 'block';
+                        } else {
+                            section.style.display = 'none';
+                        }
+                    }
+                });
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('animeSearch');
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            const animeItems = document.querySelectorAll('.anime-item');
+            
+            animeItems.forEach(item => {
+                const title = item.querySelector('h3').textContent.toLowerCase();
+                if (title.includes(searchTerm)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+
+        // Anime card hover effects
+        const animeCards = document.querySelectorAll('.anime-card');
+        animeCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.querySelector('.play-overlay').style.opacity = '1';
+            });
+            card.addEventListener('mouseleave', function() {
+                this.querySelector('.play-overlay').style.opacity = '0';
+            });
+        });
+    </script>
+</body>
+</html>

@@ -2,224 +2,236 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Animaze | Home</title>
+    <title>Animaze | Community</title>
     <link rel="stylesheet" href="./Community.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    
-    <div class="navbar">
-        <div class="home"><a href="home.html">Home</a></div>
-        <div class="Anime"><a href="anime.html">Anime</a></div>
-        
-        <div class="Community"><a href="Community.html">Community</a></div>
-        <div class="About_us"><a href="aboutUs.html">About Us</a></div>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">ANIMAZE</span>
+                <span class="logo-pulse"></span>
+            </div>
+            <div class="nav-links">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="anime.html" class="nav-link">Anime</a>
+                <a href="Community.html" class="nav-link active">Community</a>
+                <a href="aboutUs.html" class="nav-link">About Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1 class="page-title">Community Discussions</h1>
+        <p class="page-subtitle">Join the conversation with fellow anime fans</p>
     </div>
-    <ul class="accordian">
-        <li>
-          <input type="radio" name="accordian" id="first">
-          <label for="first">Season 1</label>
-          <div class="episodes">
-            <div class="commentBox">
-                  
-                  <div class="comments">
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two">GOOD</div>
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two">GOOD</div>
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two">GOOD</div>
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two" id="add_after_me">GOOD</div>
-                  </div>
-                  <div class="userComment">
-                    <img src="profile.png" alt="">
-                    <form role="form">
-                      <label for="Comment">Your Comment:
-                      <input  id="comm" type="text">
-                      </label>
-                      <button type="submit">Submit</button>
-                    </form>
+
+    <!-- Main Content -->
+    <div class="community-container">
+        <!-- Discussion Topics -->
+        <div class="topics-section">
+            <div class="section-header">
+                <h2>💬 Discussion Topics</h2>
+                <button class="add-topic-btn" id="showTopicForm">
+                    <i class="icon">➕</i> New Topic
+                </button>
+            </div>
+
+            <!-- New Topic Form -->
+            <div class="topic-form" id="topicForm" style="display: none;">
+                <h3>Create New Topic</h3>
+                <input type="text" id="topicTitle" placeholder="Topic title..." class="topic-input">
+                <textarea id="topicDescription" placeholder="Describe your topic..." class="topic-textarea"></textarea>
+                <div class="form-actions">
+                    <button class="submit-btn" id="submitTopic">Create Topic</button>
+                    <button class="cancel-btn" id="cancelTopic">Cancel</button>
                 </div>
             </div>
-          </div>
-        </li>
-        <li>
-          <input type="radio" name="accordian" id="second">
-          <label for="second">Season 2</label>
-          <div class="episodes">
-            <div class="commentBox">
-                  
-                  <div class="comments">
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two">GOOD</div>
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two">GOOD</div>
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two">GOOD</div>
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two" id="add_after_me">GOOD</div>
-                  </div>
-                  <div class="userComment">
-                    <img src="profile.png" alt="">
-                    <form role="form">
-                      <label for="Comment">Your Comment:
-                      <input  id="comm2" type="text">
-                      </label>
-                      <button type="submit">Submit</button>
-                    </form>
+
+            <!-- Topics List -->
+            <div class="topics-list">
+                <div class="topic-card">
+                    <div class="topic-header">
+                        <h3>Attack on Titan - Final Season Discussion</h3>
+                        <span class="topic-badge hot">🔥 Hot</span>
+                    </div>
+                    <p class="topic-description">Let's discuss the epic finale of Attack on Titan!</p>
+                    <div class="topic-meta">
+                        <span class="topic-author">👤 AnimeKing</span>
+                        <span class="topic-stats">💬 245 replies • 👁️ 1.2k views</span>
+                        <span class="topic-time">2 hours ago</span>
+                    </div>
+                    <button class="view-discussion-btn" data-topic="aot">View Discussion</button>
+                </div>
+
+                <div class="topic-card">
+                    <div class="topic-header">
+                        <h3>Demon Slayer Season 3 - Predictions</h3>
+                        <span class="topic-badge new">✨ New</span>
+                    </div>
+                    <p class="topic-description">What do you think will happen in the next season?</p>
+                    <div class="topic-meta">
+                        <span class="topic-author">👤 OtakuMaster</span>
+                        <span class="topic-stats">💬 89 replies • 👁️ 543 views</span>
+                        <span class="topic-time">5 hours ago</span>
+                    </div>
+                    <button class="view-discussion-btn" data-topic="demon-slayer">View Discussion</button>
+                </div>
+
+                <div class="topic-card">
+                    <div class="topic-header">
+                        <h3>Best Anime Openings of All Time</h3>
+                        <span class="topic-badge trending">📈 Trending</span>
+                    </div>
+                    <p class="topic-description">Share your favorite anime opening songs!</p>
+                    <div class="topic-meta">
+                        <span class="topic-author">👤 MusicLover</span>
+                        <span class="topic-stats">💬 312 replies • 👁️ 2.1k views</span>
+                        <span class="topic-time">1 day ago</span>
+                    </div>
+                    <button class="view-discussion-btn" data-topic="openings">View Discussion</button>
+                </div>
+
+                <div class="topic-card">
+                    <div class="topic-header">
+                        <h3>Underrated Anime Recommendations</h3>
+                    </div>
+                    <p class="topic-description">Let's talk about hidden gems that deserve more attention!</p>
+                    <div class="topic-meta">
+                        <span class="topic-author">👤 AnimeFan2023</span>
+                        <span class="topic-stats">💬 156 replies • 👁️ 890 views</span>
+                        <span class="topic-time">2 days ago</span>
+                    </div>
+                    <button class="view-discussion-btn" data-topic="underrated">View Discussion</button>
                 </div>
             </div>
-          </div>
-          </div>
-        </li>
-        <li>
-          <input type="radio" name="accordian" id="third">
-          <label for="third">Season 3</label>
-          <div class="episodes">
-            <div class="commentBox">
-                  
-                  <div class="comments">
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two">GOOD</div>
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two">GOOD</div>
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two">GOOD</div>
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two" id="add_after_me">GOOD</div>
-                  </div>
-                  <div class="userComment">
-                    <img src="profile.png" alt="">
-                    <form role="form">
-                      <label for="Comment">Your Comment:
-                      <input  id="comm" type="text">
-                      </label>
-                      <button type="submit">Submit</button>
-                    </form>
+        </div>
+
+        <!-- Discussion View (Hidden by default) -->
+        <div class="discussion-view" id="discussionView" style="display: none;">
+            <button class="back-btn" id="backToTopics">← Back to Topics</button>
+            
+            <div class="discussion-header">
+                <h2 id="discussionTitle">Attack on Titan - Final Season Discussion</h2>
+                <div class="discussion-meta">
+                    <span>Started by <strong>AnimeKing</strong></span>
+                    <span>2 hours ago</span>
                 </div>
             </div>
-          </div>
-          </div>
-        </li>
-        <li>
-          <input type="radio" name="accordian" id="fourth">
-          <label for="fourth">Season 4</label>
-          <div class="episodes">
-            <div class="commentBox">
-                  
-                  <div class="comments">
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two">GOOD</div>
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two">GOOD</div>
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two">GOOD</div>
-                    <div class="comment one">GOOD</div>
-                    <div class="comment two" id="add_after_me">GOOD</div>
-                  </div>
-                  <div class="userComment">
-                    <img src="profile.png" alt="">
-                    <form role="form">
-                      <label for="Comment">Your Comment:
-                      <input  id="comm" type="text">
-                      </label>
-                      <button type="submit">Submit</button>
-                    </form>
+
+            <div class="posts-container" id="postsContainer">
+                <div class="post">
+                    <div class="post-author">
+                        <div class="author-avatar">👤</div>
+                        <div class="author-info">
+                            <h4>AnimeKing</h4>
+                            <span>Original Poster</span>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p>Just finished watching the latest episode and WOW! The animation quality was absolutely stunning. What did you all think about the ending?</p>
+                        <div class="post-actions">
+                            <button class="like-btn"><span class="icon">👍</span> Like (42)</button>
+                            <button class="reply-btn"><span class="icon">💬</span> Reply</button>
+                            <span class="post-time">2 hours ago</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="post reply">
+                    <div class="post-author">
+                        <div class="author-avatar">👩</div>
+                        <div class="author-info">
+                            <h4>MangaReader</h4>
+                            <span>Member</span>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p>I totally agree! MAPPA really outdid themselves with this episode. The soundtrack was also perfect for those emotional scenes.</p>
+                        <div class="post-actions">
+                            <button class="like-btn"><span class="icon">👍</span> Like (28)</button>
+                            <button class="reply-btn"><span class="icon">💬</span> Reply</button>
+                            <span class="post-time">1 hour ago</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="post reply">
+                    <div class="post-author">
+                        <div class="author-avatar">🧑</div>
+                        <div class="author-info">
+                            <h4>TitanSlayer99</h4>
+                            <span>Member</span>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p>Can we talk about THAT plot twist? I did NOT see that coming at all!</p>
+                        <div class="post-actions">
+                            <button class="like-btn"><span class="icon">👍</span> Like (15)</button>
+                            <button class="reply-btn"><span class="icon">💬</span> Reply</button>
+                            <span class="post-time">45 minutes ago</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-          </div>
-          </div>
-        </li>
-        <li>
-          <input type="radio" name="accordian" id="fifth">
-          <label for="fifth">Season 5</label>
-          <div class="episodes">
-            <ul>
-              <li>Episode 1</li>
-              <li>Episode 2</li>
-              <li>Episode 3</li>
-              <li>Episode 4</li>
-              <li>Episode 5</li>
-              <li>Episode 6</li>
-              <li>Episode 7</li>
-              <li>Episode 8</li>
-              <li>Episode 9</li>
-              <li>Episode 10</li>
-            </ul>
-          </div>
-        </li>
-      </ul>
-      <div class="userTopic">
-                    <img src="profile.png" alt="">
-                    <form id="form">
-                      <label for="Topic">Add topic:
-                      <input  id="topic" type="text">
-                      </label>
-                      <button type="submit">Add</button>
-                    </form>
-      </div>
-      <script>
-const inputBox = document.querySelector('#comm');
-const form = document.querySelector('[role="form"]');
-const commentList = document.querySelector('.comments');
 
-const createComment = (comment) =>{
-    const newComment = document.createElement('div');
-    newComment.innerHTML = `
-    <div class="comment one">${comment}</div>
-    `
-    commentList.append(newComment);
-}
+            <!-- Reply Form -->
+            <div class="reply-form">
+                <div class="user-avatar">👤</div>
+                <textarea id="replyText" placeholder="Share your thoughts..." class="reply-textarea"></textarea>
+                <button class="submit-reply-btn" id="submitReply">Post Reply</button>
+            </div>
+        </div>
+    </div>
 
-const addComment = (e) => {
-    e.preventDefault();
-    if (inputBox.value.trim() !== "") {
-        createComment(inputBox.value)
-        inputBox.value = ""
-    }
-}
+    <!-- Sidebar Stats -->
+    <div class="community-sidebar">
+        <div class="stats-card">
+            <h3>📊 Community Stats</h3>
+            <div class="stat-item">
+                <span class="stat-value">12,458</span>
+                <span class="stat-label">Members</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-value">3,247</span>
+                <span class="stat-label">Active Topics</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-value">89,234</span>
+                <span class="stat-label">Total Posts</span>
+            </div>
+        </div>
 
-form.addEventListener('submit',addComment);
+        <div class="active-users-card">
+            <h3>🟢 Online Now</h3>
+            <div class="user-list">
+                <div class="user-item">
+                    <span class="user-avatar">👤</span>
+                    <span class="user-name">AnimeKing</span>
+                </div>
+                <div class="user-item">
+                    <span class="user-avatar">👩</span>
+                    <span class="user-name">OtakuQueen</span>
+                </div>
+                <div class="user-item">
+                    <span class="user-avatar">🧑</span>
+                    <span class="user-name">MangaLover</span>
+                </div>
+                <div class="user-item">
+                    <span class="user-avatar">👨</span>
+                    <span class="user-name">AnimeFan99</span>
+                </div>
+            </div>
+            <p class="online-count">+124 more online</p>
+        </div>
+    </div>
 
-
-const inputBox1 = document.querySelector('#topic');
-const form1 = document.querySelector('#form');
-const topicList = document.querySelector('.accordian');
-
-const createTopic = (Topic) =>{
-    const newTopic = document.createElement('li');
-    newTopic.innerHTML=`<input type="radio" name="accordian" id="second">
-    <label for="second">${Topic}</label>
-    <div class="episodes">
-      <ul>
-        <li>Episode 1</li>
-        <li>Episode 2</li>
-        <li>Episode 3</li>
-        <li>Episode 4</li>
-        <li>Episode 5</li>
-        <li>Episode 6</li>
-        <li>Episode 7</li>
-        <li>Episode 8</li>
-        <li>Episode 9</li>
-        <li>Episode 10</li>
-      </ul>
-    </div>`
-    
-    topicList.append(newTopic);
-}
-
-const addTopic = (e) => {
-    e.preventDefault();
-    if (inputBox1.value.trim() !== "") {
-        createTopic(inputBox1.value)
-        inputBox1.value = ""
-    }
-}
-
-form1.addEventListener('submit',addTopic);
-      </script>
-      <script src="Community.js"></script>
+    <script src="./Community.js"></script>
 </body>
 </html>
